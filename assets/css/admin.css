@@ -1,0 +1,339 @@
+.mpec-wrap {
+    max-width: 1400px;
+}
+
+.mpec-card {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+
+.mpec-card h2 {
+    margin-top: 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.mpec-form-row {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.mpec-form-col-main {
+    flex: 1;
+    min-width: 600px;
+}
+
+.mpec-form-col-side {
+    width: 320px;
+}
+
+@media (max-width: 1200px) {
+    .mpec-form-col-main {
+        min-width: 100%;
+    }
+    .mpec-form-col-side {
+        width: 100%;
+    }
+}
+
+.mpec-campaign-form label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.mpec-campaign-form p {
+    margin-bottom: 15px;
+}
+
+.mpec-checkbox-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 5px;
+}
+
+.mpec-checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    background: #f0f0f1;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.mpec-checkbox-label:hover {
+    background: #e0e0e1;
+}
+
+.mpec-checkbox-label input[type="checkbox"]:checked + span,
+.mpec-checkbox-label:has(input:checked) {
+    background: #2271b1;
+    color: #fff;
+}
+
+.mpec-date-range {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.mpec-date-range input {
+    flex: 1;
+}
+
+.mpec-merge-tags {
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.mpec-merge-tag {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.mpec-merge-tag:hover {
+    background: #f0f6fc;
+}
+
+.mpec-merge-tag:last-child {
+    border-bottom: none;
+}
+
+.mpec-merge-tag code {
+    display: block;
+    background: #2271b1;
+    color: #fff;
+    padding: 4px 8px;
+    border-radius: 3px;
+    margin-bottom: 5px;
+    font-size: 12px;
+}
+
+.mpec-merge-tag span {
+    font-size: 12px;
+    color: #666;
+}
+
+.mpec-status {
+    display: inline-block;
+    padding: 3px 8px;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+.mpec-status-draft {
+    background: #f0f0f1;
+    color: #50575e;
+}
+
+.mpec-status-sending {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.mpec-status-completed,
+.mpec-status-sent,
+.mpec-status-active {
+    background: #d4edda;
+    color: #155724;
+}
+
+.mpec-status-failed,
+.mpec-status-cancelled,
+.mpec-status-expired {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.mpec-status-pending,
+.mpec-status-suspended {
+    background: #e2e3e5;
+    color: #383d41;
+}
+
+.mpec-modal {
+    display: none;
+    position: fixed;
+    z-index: 100000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    overflow: auto;
+}
+
+.mpec-modal-content {
+    background-color: #fff;
+    margin: 5% auto;
+    padding: 30px;
+    border-radius: 4px;
+    width: 90%;
+    max-width: 500px;
+    position: relative;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.mpec-modal-large {
+    max-width: 900px;
+}
+
+.mpec-modal-close {
+    position: absolute;
+    right: 15px;
+    top: 10px;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #aaa;
+    transition: color 0.2s;
+}
+
+.mpec-modal-close:hover {
+    color: #333;
+}
+
+.mpec-stats-overview {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.mpec-stat-box {
+    flex: 1;
+    text-align: center;
+    padding: 20px;
+    background: #f0f0f1;
+    border-radius: 4px;
+}
+
+.mpec-stat-box.mpec-stat-sent {
+    background: #d4edda;
+}
+
+.mpec-stat-box.mpec-stat-failed {
+    background: #f8d7da;
+}
+
+.mpec-stat-number {
+    display: block;
+    font-size: 36px;
+    font-weight: 700;
+    color: #1d2327;
+}
+
+.mpec-stat-label {
+    display: block;
+    font-size: 14px;
+    color: #50575e;
+    margin-top: 5px;
+}
+
+.mpec-filter-row {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    align-items: flex-end;
+}
+
+.mpec-filter-col {
+    flex: 1;
+    min-width: 200px;
+}
+
+.mpec-filter-col label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.mpec-member-badge {
+    display: inline-block;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-size: 11px;
+    margin: 2px;
+}
+
+#mpec-recipient-count {
+    margin-left: 10px;
+    font-weight: 600;
+    color: #2271b1;
+}
+
+.mpec-template-preview-frame {
+    border: 1px solid #ddd;
+    padding: 20px;
+    background: #fff;
+    max-height: 500px;
+    overflow-y: auto;
+}
+
+.mpec-loading {
+    text-align: center;
+    padding: 40px;
+}
+
+.mpec-loading::after {
+    content: '';
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    border: 3px solid #f3f3f3;
+    border-top: 3px solid #2271b1;
+    border-radius: 50%;
+    animation: mpec-spin 1s linear infinite;
+}
+
+@keyframes mpec-spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.mpec-notice {
+    padding: 12px 15px;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+.mpec-notice-success {
+    background: #d4edda;
+    border: 1px solid #c3e6cb;
+    color: #155724;
+}
+
+.mpec-notice-error {
+    background: #f8d7da;
+    border: 1px solid #f5c6cb;
+    color: #721c24;
+}
+
+.wp-list-table .column-actions {
+    width: 200px;
+}
+
+.widefat td button,
+.widefat th button {
+    margin-right: 5px;
+}
+
+#template_content {
+    font-family: monospace;
+    font-size: 13px;
+}
+
+.mpec-campaign-form .mce-tinymce {
+    margin-bottom: 15px;
+}
