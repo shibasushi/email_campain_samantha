@@ -13,3 +13,4 @@ Commit 11 - 2024-06-04T13:15:25 - Fix database queries
 Commit 12 - 2024-06-06T20:55:51 - Update email validation
 Commit 13 - 2024-06-06T20:42:33 - Improve error handling
 Commit 14 - 2024-06-06T11:08:19 - Add template preview
+Commit 15 - 2024-06-06T21:26:40 - Refactor code structure
