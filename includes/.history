@@ -157,3 +157,4 @@ Commit 155 - 2024-07-12T14:33:24 - Add token refresh
 Commit 156 - 2024-07-12T15:11:24 - Update auth flow
 Commit 157 - 2024-07-12T17:37:25 - Fix permission checks
 Commit 158 - 2024-07-12T11:05:04 - Add role support
+Commit 159 - 2024-07-14T18:54:12 - Update capability system
