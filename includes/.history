@@ -169,3 +169,4 @@ Commit 167 - 2024-07-17T10:17:27 - Add scheduling feature
 Commit 168 - 2024-07-17T21:56:51 - Update queue manager
 Commit 169 - 2024-07-17T19:45:05 - Fix priority handling
 Commit 170 - 2024-07-17T16:00:50 - Add rate limiting
+Commit 171 - 2024-07-19T19:03:19 - Update throttling
