@@ -174,3 +174,4 @@ Commit 172 - 2024-07-19T20:46:17 - Fix burst control
 Commit 173 - 2024-07-19T10:26:38 - Initial plugin structure
 Commit 174 - 2024-07-19T18:12:20 - Add database schema
 Commit 175 - 2024-07-20T16:41:08 - Create admin menu
+Commit 176 - 2024-07-20T11:31:42 - Implement MemberPress integration
