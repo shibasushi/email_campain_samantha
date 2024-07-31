@@ -214,3 +214,4 @@ Commit 212 - 2024-07-30T13:35:03 - Update security checks
 Commit 213 - 2024-07-30T19:57:48 - Fix SQL queries
 Commit 214 - 2024-07-30T17:15:28 - Add pagination support
 Commit 215 - 2024-07-31T15:38:13 - Update list tables
+Commit 216 - 2024-07-31T22:44:14 - Fix sorting issues
