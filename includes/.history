@@ -227,3 +227,4 @@ Commit 225 - 2024-08-03T21:31:41 - Fix template rendering
 Commit 226 - 2024-08-03T09:58:28 - Add HTML sanitization
 Commit 227 - 2024-08-03T15:42:00 - Update content filters
 Commit 228 - 2024-08-03T11:36:19 - Fix encoding issues
+Commit 229 - 2024-08-03T17:54:16 - Add charset support
