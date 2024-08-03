@@ -226,3 +226,4 @@ Commit 224 - 2024-08-01T18:41:54 - Update error messages
 Commit 225 - 2024-08-03T21:31:41 - Fix template rendering
 Commit 226 - 2024-08-03T09:58:28 - Add HTML sanitization
 Commit 227 - 2024-08-03T15:42:00 - Update content filters
+Commit 228 - 2024-08-03T11:36:19 - Fix encoding issues
