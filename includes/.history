@@ -229,3 +229,4 @@ Commit 227 - 2024-08-03T15:42:00 - Update content filters
 Commit 228 - 2024-08-03T11:36:19 - Fix encoding issues
 Commit 229 - 2024-08-03T17:54:16 - Add charset support
 Commit 230 - 2024-08-04T18:09:31 - Update email wrapper
+Commit 231 - 2024-08-04T14:43:53 - Fix inline styles
