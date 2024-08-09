@@ -250,3 +250,4 @@ Commit 248 - 2024-08-07T15:57:07 - Update regex patterns
 Commit 249 - 2024-08-07T20:42:34 - Fix email parsing
 Commit 250 - 2024-08-09T19:18:38 - Add domain checks
 Commit 251 - 2024-08-09T10:26:57 - Update bounce handling
+Commit 252 - 2024-08-09T22:12:21 - Fix unsubscribe link
