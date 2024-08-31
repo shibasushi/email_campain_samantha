@@ -323,3 +323,4 @@ Commit 321 - 2024-08-31T17:12:47 - Fix real-time sync
 Commit 322 - 2024-08-31T20:51:01 - Add WebSocket support
 Commit 323 - 2024-08-31T22:44:57 - Update connection handling
 Commit 324 - 2024-08-31T15:58:01 - Fix reconnection logic
+Commit 325 - 2024-08-31T14:13:47 - Add heartbeat check
