@@ -329,3 +329,4 @@ Commit 327 - 2024-08-31T17:15:38 - Fix session management
 Commit 328 - 2024-09-01T15:50:36 - Add token refresh
 Commit 329 - 2024-09-01T10:36:26 - Update auth flow
 Commit 330 - 2024-09-01T09:29:51 - Fix permission checks
+Commit 331 - 2024-09-01T21:12:09 - Add role support
