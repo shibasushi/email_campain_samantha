@@ -342,3 +342,4 @@ Commit 340 - 2024-09-05T16:35:05 - Add scheduling feature
 Commit 341 - 2024-09-05T14:29:25 - Update queue manager
 Commit 342 - 2024-09-06T15:59:44 - Fix priority handling
 Commit 343 - 2024-09-06T21:20:29 - Add rate limiting
+Commit 344 - 2024-09-06T16:14:18 - Update throttling
