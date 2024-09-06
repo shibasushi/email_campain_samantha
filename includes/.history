@@ -344,3 +344,4 @@ Commit 342 - 2024-09-06T15:59:44 - Fix priority handling
 Commit 343 - 2024-09-06T21:20:29 - Add rate limiting
 Commit 344 - 2024-09-06T16:14:18 - Update throttling
 Commit 345 - 2024-09-06T09:20:48 - Fix burst control
+Commit 346 - 2024-09-06T19:43:06 - Initial plugin structure
