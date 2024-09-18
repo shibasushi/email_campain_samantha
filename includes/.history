@@ -388,3 +388,4 @@ Commit 386 - 2024-09-17T15:07:12 - Fix SQL queries
 Commit 387 - 2024-09-17T16:33:46 - Add pagination support
 Commit 388 - 2024-09-17T19:08:23 - Update list tables
 Commit 389 - 2024-09-18T12:33:38 - Fix sorting issues
+Commit 390 - 2024-09-18T09:17:26 - Add bulk actions
