@@ -390,3 +390,4 @@ Commit 388 - 2024-09-17T19:08:23 - Update list tables
 Commit 389 - 2024-09-18T12:33:38 - Fix sorting issues
 Commit 390 - 2024-09-18T09:17:26 - Add bulk actions
 Commit 391 - 2024-09-18T17:15:00 - Improve performance
+Commit 392 - 2024-09-18T13:03:23 - Fix memory usage
