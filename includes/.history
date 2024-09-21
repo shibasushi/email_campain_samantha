@@ -401,3 +401,4 @@ Commit 399 - 2024-09-21T18:27:06 - Add HTML sanitization
 Commit 400 - 2024-09-21T10:31:41 - Update content filters
 Commit 401 - 2024-09-21T21:30:40 - Fix encoding issues
 Commit 402 - 2024-09-21T17:44:47 - Add charset support
+Commit 403 - 2024-09-21T19:27:25 - Update email wrapper
