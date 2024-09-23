@@ -403,3 +403,4 @@ Commit 401 - 2024-09-21T21:30:40 - Fix encoding issues
 Commit 402 - 2024-09-21T17:44:47 - Add charset support
 Commit 403 - 2024-09-21T19:27:25 - Update email wrapper
 Commit 404 - 2024-09-21T14:01:58 - Fix inline styles
+Commit 405 - 2024-09-23T13:43:45 - Add responsive tables
