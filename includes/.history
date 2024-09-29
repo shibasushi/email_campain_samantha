@@ -434,3 +434,4 @@ Commit 432 - 2024-09-29T21:29:59 - Add export feature
 Commit 433 - 2024-09-29T17:31:48 - Update CSV format
 Commit 434 - 2024-09-29T10:33:51 - Fix data escaping
 Commit 435 - 2024-09-29T12:07:51 - Add import feature
+Commit 436 - 2024-09-29T10:59:23 - Update file handling
