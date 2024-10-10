@@ -478,3 +478,4 @@ Commit 476 - 2024-10-10T10:27:46 - Fix canvas size
 Commit 477 - 2024-10-10T19:41:31 - Add zoom controls
 Commit 478 - 2024-10-10T17:46:36 - Update scroll behavior
 Commit 479 - 2024-10-10T21:03:18 - Fix overflow issues
+Commit 480 - 2024-10-10T22:31:57 - Add undo/redo
