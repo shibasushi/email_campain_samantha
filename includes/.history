@@ -494,3 +494,4 @@ Commit 492 - 2024-10-15T09:32:03 - Add user presence
 Commit 493 - 2024-10-15T10:11:57 - Update notifications
 Commit 494 - 2024-10-15T12:26:43 - Fix real-time sync
 Commit 495 - 2024-10-18T17:30:22 - Add WebSocket support
+Commit 496 - 2024-10-18T16:39:49 - Update connection handling
