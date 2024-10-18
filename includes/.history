@@ -498,3 +498,4 @@ Commit 496 - 2024-10-18T16:39:49 - Update connection handling
 Commit 497 - 2024-10-18T13:47:44 - Fix reconnection logic
 Commit 498 - 2024-10-18T14:52:21 - Add heartbeat check
 Commit 499 - 2024-10-18T15:11:23 - Update timeout settings
+Commit 500 - 2024-10-18T21:30:50 - Fix session management
