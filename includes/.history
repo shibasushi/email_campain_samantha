@@ -496,3 +496,4 @@ Commit 494 - 2024-10-15T12:26:43 - Fix real-time sync
 Commit 495 - 2024-10-18T17:30:22 - Add WebSocket support
 Commit 496 - 2024-10-18T16:39:49 - Update connection handling
 Commit 497 - 2024-10-18T13:47:44 - Fix reconnection logic
+Commit 498 - 2024-10-18T14:52:21 - Add heartbeat check
