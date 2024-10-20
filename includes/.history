@@ -503,3 +503,4 @@ Commit 501 - 2024-10-19T14:08:12 - Add token refresh
 Commit 502 - 2024-10-19T20:24:14 - Update auth flow
 Commit 503 - 2024-10-19T14:32:37 - Fix permission checks
 Commit 504 - 2024-10-20T11:45:01 - Add role support
+Commit 505 - 2024-10-20T11:09:38 - Update capability system
