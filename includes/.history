@@ -515,3 +515,4 @@ Commit 513 - 2024-10-24T15:17:19 - Add scheduling feature
 Commit 514 - 2024-10-24T17:08:17 - Update queue manager
 Commit 515 - 2024-10-24T20:17:04 - Fix priority handling
 Commit 516 - 2024-10-25T12:55:09 - Add rate limiting
+Commit 517 - 2024-10-25T22:53:42 - Update throttling
