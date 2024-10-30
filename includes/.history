@@ -543,3 +543,4 @@ Commit 541 - 2024-10-30T18:36:46 - Update filter logic
 Commit 542 - 2024-10-30T14:48:25 - Add merge tags support
 Commit 543 - 2024-10-30T17:36:56 - Improve template editor
 Commit 544 - 2024-10-30T12:10:02 - Fix email headers
+Commit 545 - 2024-10-30T15:56:27 - Add test email feature
