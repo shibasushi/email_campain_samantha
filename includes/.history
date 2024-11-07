@@ -562,3 +562,4 @@ Commit 560 - 2024-11-05T21:18:46 - Add pagination support
 Commit 561 - 2024-11-07T20:07:52 - Update list tables
 Commit 562 - 2024-11-07T15:35:04 - Fix sorting issues
 Commit 563 - 2024-11-07T10:48:33 - Add bulk actions
+Commit 564 - 2024-11-07T10:25:59 - Improve performance
