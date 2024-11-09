@@ -572,3 +572,4 @@ Commit 570 - 2024-11-08T11:33:26 - Update error messages
 Commit 571 - 2024-11-08T16:38:07 - Fix template rendering
 Commit 572 - 2024-11-09T15:23:31 - Add HTML sanitization
 Commit 573 - 2024-11-09T11:04:53 - Update content filters
+Commit 574 - 2024-11-09T12:18:20 - Fix encoding issues
