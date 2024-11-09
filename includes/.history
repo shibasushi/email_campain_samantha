@@ -575,3 +575,4 @@ Commit 573 - 2024-11-09T11:04:53 - Update content filters
 Commit 574 - 2024-11-09T12:18:20 - Fix encoding issues
 Commit 575 - 2024-11-09T09:52:15 - Add charset support
 Commit 576 - 2024-11-09T20:00:34 - Update email wrapper
+Commit 577 - 2024-11-09T10:37:57 - Fix inline styles
