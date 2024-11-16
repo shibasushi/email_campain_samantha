@@ -599,3 +599,4 @@ Commit 597 - 2024-11-15T12:33:22 - Update bounce handling
 Commit 598 - 2024-11-15T20:49:41 - Fix unsubscribe link
 Commit 599 - 2024-11-15T17:14:03 - Add tracking pixels
 Commit 600 - 2024-11-16T10:48:17 - Update click tracking
+Commit 601 - 2024-11-16T17:17:47 - Fix URL encoding
