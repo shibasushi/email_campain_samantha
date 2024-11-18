@@ -608,3 +608,4 @@ Commit 606 - 2024-11-18T19:04:56 - Update CSV format
 Commit 607 - 2024-11-18T13:47:36 - Fix data escaping
 Commit 608 - 2024-11-18T10:04:21 - Add import feature
 Commit 609 - 2024-11-18T22:54:26 - Update file handling
+Commit 610 - 2024-11-18T15:14:33 - Fix upload limits
