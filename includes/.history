@@ -606,3 +606,4 @@ Commit 604 - 2024-11-16T13:04:27 - Fix report generation
 Commit 605 - 2024-11-16T14:42:48 - Add export feature
 Commit 606 - 2024-11-18T19:04:56 - Update CSV format
 Commit 607 - 2024-11-18T13:47:36 - Fix data escaping
+Commit 608 - 2024-11-18T10:04:21 - Add import feature
