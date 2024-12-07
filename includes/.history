@@ -674,3 +674,4 @@ Commit 672 - 2024-12-05T17:50:30 - Update timeout settings
 Commit 673 - 2024-12-05T14:46:41 - Fix session management
 Commit 674 - 2024-12-05T16:09:59 - Add token refresh
 Commit 675 - 2024-12-07T11:03:37 - Update auth flow
+Commit 676 - 2024-12-07T21:57:26 - Fix permission checks
