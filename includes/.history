@@ -692,3 +692,4 @@ Commit 690 - 2024-12-10T10:35:57 - Update throttling
 Commit 691 - 2024-12-10T16:54:21 - Fix burst control
 Commit 692 - 2024-12-10T20:03:45 - Initial plugin structure
 Commit 693 - 2024-12-11T14:35:54 - Add database schema
+Commit 694 - 2024-12-11T13:56:05 - Create admin menu
