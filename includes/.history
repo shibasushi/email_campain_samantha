@@ -721,3 +721,4 @@ Commit 719 - 2024-12-17T14:25:34 - Update admin UI
 Commit 720 - 2024-12-17T19:51:12 - Fix modal dialogs
 Commit 721 - 2024-12-17T17:30:16 - Add campaign statistics
 Commit 722 - 2024-12-20T18:16:20 - Implement email logging
+Commit 723 - 2024-12-20T15:39:48 - Fix date formatting
