@@ -734,3 +734,4 @@ Commit 732 - 2024-12-22T11:36:39 - Fix SQL queries
 Commit 733 - 2024-12-22T19:38:56 - Add pagination support
 Commit 734 - 2024-12-22T17:03:24 - Update list tables
 Commit 735 - 2024-12-23T11:09:48 - Fix sorting issues
+Commit 736 - 2024-12-23T15:53:02 - Add bulk actions
